@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+img {
+    width: 100%;
+}
+
+
+/* HEADER SECTION */
+
+.header {
+    width: 100%;
+    background-color: #242036;
+    display: inline-block;
+    color: #C9B4FF;
+    text-align: center;
+    padding: 25px 0px;
+}
+
+.header h1,
+.header p {
+    margin: 10px;
+}
+
+.header h1 {
+    color: white;
+}
+
+.links {
+    margin-top: 15px;
+}
+
+.header a,
+.contactme a {
+    padding: 5px 15px;
+    border: 1px solid;
+    margin: 3px;
+    color: white;
+    border-radius: 25px;
+    background-color: #ab9fea3b;
+    transition: opacity 0.2s;
+}
+
+.header a:hover,
+.contactme a:hover {
+    opacity: 0.7;
+}
+
+
+/* ABOUT ME */
+
+.about {
+    background-color: #FFFFFF;
+    padding: 25px;
+}
+
+.about h2 {
+    margin: 10px 0px;
+}
+
+.about-content {
+    margin-top: 25px;
+    display: flow-root;
+}
+
+.about img {
+    border: 2px solid #C9B4FF;
+    border-radius: 80px;
+}
+
+.about-img {
+    width: 20%;
+    float: left;
+}
+
+.about-description {
+    width: 75%;
+    float: right;
+    color: #706980;
+}
+
+.about-description p {
+    margin: 5px 0px;
+}
+
+.about-description span {
+    color: #242036;
+    font-weight: bold;
+}
+
+.about-description a {
+    padding: 7px 10px;
+    margin: 5px 0px;
+    background-color: #C9B4FF;
+    color: #242036;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 20px;
+    transition: opacity 1s;
+}
+
+.about-description a:hover {
+    opacity: 0.8;
+}
+
+
+/* My Skills */
+
+.myskill {
+    padding: 25px;
+}
+
+.myskill h2 {
+    padding: 10px 0px;
+}
+
+.myskill p {
+    padding: 10px 0px;
+}
+
+.myskill-cards {
+    display: flow-root;
+}
+
+.card {
+    background-color: #F5F2FA;
+    float: left;
+    padding: 10px;
+    margin: 15px 10px;
+    width: 22%;
+    border-radius: 15px;
+}
+
+.card h3 {
+    padding: 10px 0px;
+}
+
+.card p {
+    color: #706980;
+}
+
+
+/* Experience. */
+
+.experiences {
+    padding: 25px;
+}
+
+.experiences h2 {
+    padding: 10px 0px;
+}
+
+.excard {
+    background-color: #F5F2FA;
+    margin: 15px 0px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.excard p {
+    color: #706980;
+    padding: 8px 0px;
+}
+
+.cardlayout {
+    display: flow-root;
+}
+
+.experiences img {
+    float: left;
+    width: 10%;
+}
+
+.experience-desc {
+    float: right;
+    width: 85%;
+}
+
+
+/* contact me. */
+
+.contactme {
+    background-color: #242036;
+    color: white;
+    padding: 25px;
+    margin: 5px 0px;
+}
+
+.contactme h2,
+.contactme p {
+    margin: 15px 0px;
+}
+
+
+/* footer */
+
+.footer {
+    background-color: #C9B4FF;
+    text-align: center;
+}
+
+.footer p {
+    padding: 5px;
+}
+
+.footer span {
+    color: #2d264e;
+    text-decoration: underline;
+}
